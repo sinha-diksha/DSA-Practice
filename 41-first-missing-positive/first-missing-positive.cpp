@@ -17,9 +17,7 @@ public:
         }
         for(int i=0; i<n; i++){
             if(abs(nums[i])>n) continue;
-            cout<<nums[i]<<endl;
             int val=abs(nums[i])-1;
-            // cout<<val<<endl;
             if(nums[val]>0){
                 nums[val]=-1 * nums[val];
             }
